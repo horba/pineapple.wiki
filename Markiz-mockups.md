@@ -1,1 +1,1 @@
-![Home page](http://mepic.ru/view/?id=0839b9abce63db0843c6716eaf344239)
+![Home page](http://mepic.ru/up/pic_b/0839b9abce63db0843c6716eaf344239.png)
